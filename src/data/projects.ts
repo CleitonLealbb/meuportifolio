@@ -1,6 +1,7 @@
 import printCardapioWhats from "@/src/assets/printCardapioWhats.png";
 import saasBarbearia from "@/src/assets/printBarbearia.png";
 import printBelluarah from "@/src/assets/printBelluarah.png";
+import printSolutionsIntregrations from "@/src/assets/solucoes-integradas.png"
 
 
 export const projects = [
@@ -29,6 +30,15 @@ export const projects = [
     image: printBelluarah,
     demo: "https://belluarah.vercel.app/",
     github: "https://github.com/CleitonLealbb/Belluarah",
+    stack: ["Next.js", "TypeScript", "TailwindCSS"],
+  },
+  {
+    title: "Landing Page Soluções Integradas",
+    description:
+      "Landing page moderna focada em apresentação de soluções, aprensentação com foco em captaçãos de leads através do WhatsApp!",
+    image: printSolutionsIntregrations,
+    demo: "https://adriel-soluctions.vercel.app/",
+    github: "https://github.com/CleitonLealbb/adriel-soluctions",
     stack: ["Next.js", "TypeScript", "TailwindCSS"],
   },
 ];
