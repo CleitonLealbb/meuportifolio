@@ -11,7 +11,7 @@ export const projects = [
     image: printCardapioWhats,
     demo: "https://cardapiowhats-mu.vercel.app/",
     github: "https://github.com/CleitonLealbb",
-    stack: ["Next.js", "TypeScript", "TailwindCSS", "Vercel"],
+    stack: ["HTML", "JAVA SCRIPT", "CSS", "API WHATSAPP"],
   },
   {
     title: "SaaS Barbearia",

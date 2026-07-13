@@ -6,7 +6,7 @@ import {
   Target,
  
 } from "lucide-react";
-import foto from "@/src/assets/BARBEARIA_DYLLAN-52-removebg-preview.png";
+
 const journey = [
   {
     icon: GraduationCap,
