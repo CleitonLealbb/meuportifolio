@@ -1,30 +1,28 @@
-
 import {
   GraduationCap,
   Code2,
   Briefcase,
   Target,
- 
 } from "lucide-react";
 
 const journey = [
   {
     icon: GraduationCap,
-    title: "ADS",
+    title: "Formação em ADS",
     description:
-      "Início da formação em Análise e Desenvolvimento de Sistemas.",
+      "Formado em Análise e Desenvolvimento de Sistemas.",
   },
   {
     icon: Code2,
     title: "Desenvolvimento Web",
     description:
-      "Estudo de React, Next.js, TypeScript e banco de dados.",
+      "Desenvolvimento de aplicações com React, Next.js, TypeScript, APIs e banco de dados.",
   },
   {
     icon: Target,
     title: "Projetos Reais",
     description:
-      "Criação de SaaS, Landing Pages e Sistemas Web.",
+      "Criação de SaaS, landing pages, sites institucionais e sistemas web.",
   },
 ];
 
@@ -36,7 +34,7 @@ const stats = [
   },
   {
     icon: Code2,
-    title: "Foco",
+    title: "Atuação",
     value: "Full Stack",
   },
   {
@@ -48,8 +46,6 @@ const stats = [
 
 export function AboutSection() {
   return (
-
-
     <section id="about" className="bg-white py-24">
       <div className="mx-auto max-w-6xl px-6">
         <div className="grid gap-12 md:grid-cols-[0.85fr_1.15fr]">
@@ -59,13 +55,20 @@ export function AboutSection() {
             </span>
 
             <h2 className="mt-4 text-4xl font-bold tracking-tight text-slate-950 md:text-5xl">
-              Transformando aprendizado em projetos reais.
+              Tecnologia aplicada a problemas reais.
             </h2>
-            
+
             <p className="mt-6 text-lg leading-8 text-slate-600">
-              Sou Cleiton Leal, estudante de Análise e Desenvolvimento de
-              Sistemas e desenvolvedor em formação, construindo aplicações web
-              modernas com foco em prática, organização e evolução contínua.
+              Sou Cleiton Leal, formado em Análise e Desenvolvimento de
+              Sistemas e desenvolvedor Full Stack. Crio sites, landing pages,
+              sistemas web e produtos digitais personalizados para empresas e
+              profissionais.
+            </p>
+
+            <p className="mt-4 text-lg leading-8 text-slate-600">
+              Meu objetivo é unir desenvolvimento, experiência do usuário e
+              entendimento do negócio para transformar necessidades reais em
+              soluções digitais simples, modernas e eficientes.
             </p>
           </div>
 
@@ -93,8 +96,7 @@ export function AboutSection() {
               })}
             </div>
 
-
-            <div className="mt-8 space-y-6">
+            <div className="mt-3 space-y-6">
               {journey.map((item, index) => {
                 const Icon = item.icon;
 
@@ -115,7 +117,7 @@ export function AboutSection() {
                         {item.title}
                       </h4>
 
-                      <p className="mt-1 text-sm text-slate-500">
+                      <p className="mt-1 text-sm leading-6 text-slate-500">
                         {item.description}
                       </p>
                     </div>
@@ -124,19 +126,19 @@ export function AboutSection() {
               })}
             </div>
 
-            <div className="mt-4 rounded-2xl bg-blue-600 p-6 text-white">
+            <div className="mt-3 rounded-2xl bg-blue-600 p-6 text-white">
               <div className="flex items-start gap-4">
                 <Target size={24} />
 
                 <div>
                   <h4 className="font-semibold">
-                    Objetivo Profissional
+                    Meu foco
                   </h4>
 
-                  <p className="mt-2 text-blue-100">
-                    Evoluir como desenvolvedor Full Stack,
-                    criando produtos digitais escaláveis,
-                    intuitivos e preparados para crescer.
+                  <p className="mt-1 leading-7 text-blue-100">
+                    Desenvolver soluções digitais que ajudem empresas e
+                    profissionais a melhorar sua presença online, organizar
+                    processos e transformar ideias em produtos reais.
                   </p>
                 </div>
               </div>
@@ -146,4 +148,4 @@ export function AboutSection() {
       </div>
     </section>
   );
-} 
+}
