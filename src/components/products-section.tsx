@@ -3,6 +3,7 @@
 import Image from "next/image";
 import { ExternalLink, Search } from "lucide-react";
 import { useEffect, useMemo, useState } from "react";
+import Link from "next/link";
 
 type Product = {
   id: string;
@@ -90,7 +91,15 @@ export function ProductsSection() {
       id="products"
       className="border-y border-slate-200 bg-slate-50"
     >
-      <div className="mx-auto max-w-6xl px-5 py-20 md:px-6 md:py-24">
+      <button  className=" cursor-pointer ml-10 mt-20 rounded-full px-4 py-2 text-sm font-medium transition bg-blue-600 text-white">
+
+      <Link
+       href="/"
+      >
+        Home
+      </Link>
+      </button>
+      <div className="mx-auto max-w-6xl px-5 py-15 md:px-6 md:py-10">
         <div className="max-w-2xl">
           <span className="text-sm font-semibold uppercase tracking-wider text-blue-600">
             Produtos
@@ -131,7 +140,7 @@ export function ProductsSection() {
                   key={category}
                   type="button"
                   onClick={() => setSelectedCategory(category)}
-                  className={`rounded-full px-4 py-2 text-sm font-medium transition ${isActive
+                  className={` cursor-pointer rounded-full px-4 py-2 text-sm font-medium transition ${isActive
                     ? "bg-blue-600 text-white"
                     : "border border-slate-200 bg-white text-slate-600 hover:border-blue-300 hover:text-blue-600"
                     }`}
