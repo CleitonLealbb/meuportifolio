@@ -7,7 +7,7 @@ import {
   ArrowRight,
 } from "lucide-react";
 
-const categories = [
+const category = [
   {
     icon: Laptop,
     title: "Tecnologia",
@@ -71,13 +71,13 @@ export function RecommendationsSection() {
       </div>
 
       <div className="mt-12 grid gap-5 sm:grid-cols-2 lg:grid-cols-4">
-        {categories.map((category) => {
+        {category.map((category) => {
           const Icon = category.icon;
 
           return (
             <Link
               key={category.slug}
-              href={`/recomendacoes?categoria=${category.slug}`}
+              href={`/recomendacoes?category=${category.slug}`}
               className="group rounded-2xl border border-slate-200 bg-white p-6 transition duration-300 hover:-translate-y-1 hover:border-blue-200 hover:shadow-lg"
             >
               <div className="flex h-12 w-12 items-center justify-center rounded-xl bg-blue-50 text-blue-600 transition group-hover:bg-blue-600 group-hover:text-white">
@@ -94,7 +94,6 @@ export function RecommendationsSection() {
 
               <span className="mt-6 inline-flex items-center gap-2 text-sm font-semibold text-blue-600">
                 Explorar
-
                 <ArrowRight
                   size={15}
                   className="transition group-hover:translate-x-1"

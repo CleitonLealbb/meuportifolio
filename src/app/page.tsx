@@ -16,10 +16,10 @@ export default function Home() {
 
       <main>
         <Hero />
+        <RecommendationsSection />
         <ServicesSection />
         <ProjectsSection />
         <ProcessSection />
-        <RecommendationsSection />
         <AboutSection />
         <TechBento />
         <ContactSection />
